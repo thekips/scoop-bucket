@@ -1,13 +1,13 @@
 {
-    "version": "6.4.1",
+    "version": "6.5.1",
     "description": "Animeko - 动漫资源管理工具",
     "homepage": "https://myani.org",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://d.myani.org/v6.4.1/ani-6.4.1-windows-x86_64.zip",
-            "hash": "57620c8a1690141214771b5502eda77be44ef98dee4983a6d505e053275cc9f4",
-            "extract_dir": "ani-6.4.1-windows-x86_64"
+            "url": "https://d.myani.org/v6.5.1/ani-6.5.1-windows-x86_64.zip",
+            "hash": "730935526412d66d53bab7b35978287ed8e19e5c65753c4747a3647a5a2c329b",
+            "extract_dir": "ani-6.5.1-windows-x86_64"
         }
     },
     "bin": "Ani.exe",
